@@ -5,6 +5,7 @@ theme = "yamht"
 
 [params]
   name = "yamht"
+  description = "Yet another minimalist Hugo theme"
 
 # Navbar
 [menu]
