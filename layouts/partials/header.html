@@ -9,10 +9,7 @@
         </title>
         {{/* prettier-ignore-end */}}
         {{ with .Description | default site.Params.description }}
-            <meta
-                name="description"
-                content="{{ .Description | default site.Params.description }}"
-            />
+            <meta name="description" content="{{ . }}" />
         {{ end }}
         {{ $css := resources.Get "css/style.css" | minify | fingerprint }}
         <link href="{{ $css.RelPermalink }}" rel="stylesheet" />
