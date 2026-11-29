@@ -5,5 +5,4 @@ date = '{{ .Date }}'
 description = ''
 tags = []
 showReadTime = true
-showWordCount = true
 +++

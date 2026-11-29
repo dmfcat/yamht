@@ -4,7 +4,7 @@
 <main>
     <header class="page-header">
         <h1>{{ .Title }}</h1>
-        {{ if or .Date .Params.showreadtime .Params.showwordcount }}
+        {{ if or .Date .Params.showreadtime }}
             <p class="page-info">
                 {{ with .Date }}
                     <span>
@@ -15,9 +15,6 @@
                 {{ end }}
                 {{ if .Params.showreadtime }}
                     <span>{{ .ReadingTime }} min read</span>
-                {{ end }}
-                {{ if .Params.showwordcount }}
-                    <span>{{ .WordCount }} words</span>
                 {{ end }}
             </p>
         {{ end }}
